@@ -1,6 +1,6 @@
 ---
 title: "Filmstacker Hybrid App"
-excerpt: "Angular-Ionic Hybrid PWA to collaboratively build video stories<br/><img src='https://filmstacker.com/sites/default/files/styles/widgetlargexl/public/2020-10/Desktop-Discover%403x.png'>"
+excerpt: "Angular-Ionic Hybrid PWA to collaboratively build video stories<br/><img src='/images/portfolio/FS-hero.webp' alt='Filmstacker on desktop and phone'>"
 collection: portfolio
 date: 2023-01-01
 ---
@@ -13,7 +13,9 @@ date: 2023-01-01
 ### Create trusted stories with others
 A video platform for friends, families, or colleagues to collect content and combine it into collaborative films.  
 
-<img src="https://filmstacker.com/sites/default/files/styles/widgetlargexl/public/2020-10/Desktop-Discover%403x.png" class="portfolio_img">  
+<img src="/images/portfolio/FS-hero.webp" alt="Filmstacker on desktop and phone, showing a wildlife film community" class="portfolio_img">  
+
+<img src="/images/portfolio/FS-phone.webp" alt="A Filmstacker project on a phone: the log of a sailboat in the Sea of Cortez" style="display: block; max-width: 280px; margin: 0 auto;">  
 
 <a href="https://app.filmstacker.com" target="_blank">https://app.filmstacker.com</a>  
 
