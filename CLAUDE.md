@@ -25,7 +25,7 @@ Jekyll 4.4 with Dart Sass 1.x, without the `github-pages` gem, since Actions doe
 ## Content model
 
 - **Pages** live in `_pages/` and set their own `permalink`. The home page is `_pages/about.md`. Top navigation is `_data/navigation.yml`.
-- **Collections** (`_experience`, `_portfolio`, `_talks`, `_teaching`, `_publications`) are declared in `_config.yml`, where `defaults` also assigns layouts per type. Talks, teaching and publications are leftover template content: `output: false`, commented out of navigation, and hidden on the CV by `show_*` flags in `_pages/cv.md`.
+- **Collections** (`_experience`, `_portfolio`, `_talks`, `_teaching`) are declared in `_config.yml`, where `defaults` also assigns layouts per type. Talks and teaching hold a few real notes but are unpublished: `output: false`, no listing page, and hidden on the CV by `show_*` flags in `_pages/cv.md`.
 - **Posts** dated in the future are not built (`future: false`).
 
 ### CV
@@ -48,8 +48,8 @@ The same résumé content is maintained by hand in several places: `_experience/
 - Templates include `_includes/base_path` first, then prefix internal URLs with `base_path`.
 - `assets/css/main.scss` imports the `_sass/` partials and holds a few site-specific rules at the end; Jekyll compiles it.
 - Pages load only the committed `assets/js/main.min.js`. After editing `assets/js/_main.js` or a plugin, run `npm run build:js`, since CI doesn't. `assets/js/collapse.js` is not in the bundle.
+- Link previews come from `_includes/seo.html`: set `description` and optionally `og_image` (a JPG or PNG in `images/`) in front matter. The site default is `images/social-card.jpg`.
 
 ## Gotchas
 
 - Files without front matter, including Markdown, are copied to the public site as they are. Add non-site files to `exclude` in `_config.yml`.
-- `markdown_generator/` (TSV or BibTeX to publications and talks) and `talkmap.py` are unused template tooling.

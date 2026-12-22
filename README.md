@@ -18,8 +18,7 @@ If you have questions or curiousities, go to that link above. If you really want
   * `_posts/`
 * Footer: `_includes/footer.html`
 * Static files (like PDFs, .zip files, etc): Upload to the `files` directory 
-* Profile image (can set in _config.yml): `images/profile.png`
-* (Optional) Use the Jupyter notebooks or python scripts in the `markdown_generator` folder to generate markdown files for publications and talks from a TSV file.
+* Profile image (can set in _config.yml): `images/profile.jpg`
 
 ## Tips and hints
 
