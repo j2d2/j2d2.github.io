@@ -14,9 +14,9 @@ show_teaching: false
 
 ### Full-Stack Web &amp; AI Application Developer, Project Manager, BS in Industrial Technology Management
 
-Accomplished and innovative technology leader with decades of experience in full-stack web development, project management, and team leadership. Expert in designing and implementing scalable, secure, and user-friendly applications using cutting-edge technologies such as TypeScript, Vue, Angular, AWS, AI and blockchain. Proven track record of streamlining processes, enhancing operational efficiency, and delivering high-quality solutions on time and within budget.
+Full-stack developer and technical lead with more than 25 years across software, product and hardware operations. I build web and mobile apps for research and public use, most recently an offline-first app for a national community-science program. I also design AI agent systems, with a focus on proving their output is right.
 
-Skilled in leading cross-functional teams, fostering a collaborative and innovative environment, and mentoring junior developers. Passionate about leveraging the latest technologies and best practices to drive impactful projects that contribute to a better future. Seeking new challenges where I can apply my expertise to create meaningful and transformative technological solutions.
+My background runs from launching the iPod touch into mass production at Apple to co-founding a video startup, so I'm as comfortable with schedules, suppliers and stakeholders as I am with code. Always happy to talk about interesting challenges.
 
 ## Education
 
@@ -46,9 +46,10 @@ Skilled in leading cross-functional teams, fostering a collaborative and innovat
 * Web Applications
 * TypeScript
 * Angular
+* AI Agent Systems
 
 **Languages & Technologies:**  
-ES6+, TypeScript, Angular, Ionic, Vue, React, Redux, GraphQL, C#.NET, Python, PHP, Swift, HTML5, CSS3, Git, AWS Serverless Architectures, Docker
+ES6+, TypeScript, Angular, Ionic, Capacitor, Vue, React, Redux, GraphQL, C#.NET, Python, PHP, Swift, HTML5, CSS3, Git, AWS Serverless Architectures, Docker, Playwright, LangGraph, MCP
 
 **Applications:**  
 Visual Studio Code, X-Code, Jupyter, Anaconda, Adobe Photoshop, Illustrator, Acrobat, Blender

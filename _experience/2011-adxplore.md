@@ -3,6 +3,7 @@ title: "VP of Product and User Experience"
 company: AdXplore
 location: Santa Cruz, CA
 collection: experience
+redirect_from: /experience/2012-adxplore/
 start_date: 2011-03-01
 end_date: 2012-05-01
 tags:

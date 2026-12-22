@@ -3,6 +3,7 @@ title: "Co-Founder, Head of Development"
 company: Filmstacker Inc.
 location: San Diego, CA
 collection: experience
+redirect_from: /experience/2022-filmstacker/
 start_date: 2016-06-01
 # indicate Current with a future date
 end_date: 2023-12-31

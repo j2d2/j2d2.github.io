@@ -3,6 +3,7 @@ title: "Founder / Developer / Business Manager"
 company: VIVAwebDesign.mobi
 location: Santa Cruz, CA
 collection: experience
+redirect_from: /experience/2012-vivawebdesign/
 start_date: 2011-01-01
 end_date: 2012-06-01
 tags:

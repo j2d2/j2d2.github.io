@@ -3,6 +3,7 @@ title: "iPod New Product Operations Program Manager"
 company: Apple Computer, Inc.
 location: Cupertino, CA
 collection: experience
+redirect_from: /experience/2011-apple/
 start_date: 2008-08-11
 end_date: 2011-01-01
 tags:

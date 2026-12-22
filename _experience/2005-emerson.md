@@ -3,6 +3,7 @@ title: "New Product Introduction (NPI) Sourcing Program Manager"
 company: Emerson Embedded Computing
 location: Tempe, AZ
 collection: experience
+redirect_from: /experience/2008-emerson/
 start_date: 2005-08-01
 end_date: 2008-07-01
 tags:
