@@ -77,6 +77,22 @@ vuelidate
 
 blockchain, web3, Hierarchical Deterministic (HD) Wallets
 
+// 2025+ native apps, offline first
+angular signals, standalone components
+capacitor -> ios, android, pwa
+sqlite on the device, sync when there's signal
+aws amplify gen 2
+playwright
+
+// 2026, the ai year
+github copilot
+claude code
+ollama, open models on a mini pc
+langgraph, agents checking agents
+mcp servers
+rag, chromadb
+revisit: python, docker (told you)
+
 ```
 
 Not always direct, but encompassing no less.

@@ -2,6 +2,7 @@
 title: "Nature's Notebook"
 excerpt: "One offline-first app for iPhone, Android and the web that turns backyard observations into national climate and ecology data<br/><img src='/images/portfolio/NN-hero.webp' alt='Three screens from the new Nature&#39;s Notebook app'>"
 collection: portfolio
+og_image: portfolio/NN-card.jpg
 date: 2026-12-02
 ---
 
