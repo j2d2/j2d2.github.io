@@ -2,6 +2,7 @@
 permalink: /
 title: "What can I say about me?"
 author_profile: true
+description: "J.D. Gibbs builds apps that help people do good science, and AI agents that argue with themselves."
 redirect_from: 
   - /about/
   - /about.html

@@ -1,11 +1,11 @@
 ---
 layout: archive
 title: "CV"
+description: "J.D. Gibbs: full-stack developer and technical lead building web and mobile apps, offline-first tools and AI agent systems."
 permalink: /cv/
 author_profile: true
 redirect_from:
   - /resume
-show_publications: false
 show_talks: false
 show_teaching: false
 ---
@@ -53,14 +53,6 @@ ES6+, TypeScript, Angular, Ionic, Capacitor, Vue, React, Redux, GraphQL, C#.NET,
 
 **Applications:**  
 Visual Studio Code, X-Code, Jupyter, Anaconda, Adobe Photoshop, Illustrator, Acrobat, Blender
-
-{% if show_publications %}
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-{% endif %}
 
 {% if show_talks %}
 Talks
